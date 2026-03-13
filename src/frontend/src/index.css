@@ -1,0 +1,100 @@
+@import url("https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,700;12..96,800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap");
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 0.97 0.008 85;
+    --foreground: 0.18 0.025 220;
+
+    --card: 1 0 0;
+    --card-foreground: 0.18 0.025 220;
+
+    --popover: 1 0 0;
+    --popover-foreground: 0.18 0.025 220;
+
+    --primary: 0.45 0.11 200;
+    --primary-foreground: 1 0 0;
+
+    --secondary: 0.94 0.015 90;
+    --secondary-foreground: 0.35 0.04 200;
+
+    --muted: 0.94 0.01 85;
+    --muted-foreground: 0.5 0.03 220;
+
+    --accent: 0.75 0.14 75;
+    --accent-foreground: 0.15 0.02 80;
+
+    --destructive: 0.56 0.21 27;
+    --destructive-foreground: 1 0 0;
+
+    --success: 0.55 0.14 145;
+    --success-foreground: 1 0 0;
+
+    --warning: 0.72 0.15 70;
+    --warning-foreground: 0.15 0.02 80;
+
+    --border: 0.89 0.015 220;
+    --input: 0.89 0.015 220;
+    --ring: 0.45 0.11 200;
+
+    --radius: 0.75rem;
+
+    --chart-1: 0.45 0.11 200;
+    --chart-2: 0.55 0.14 145;
+    --chart-3: 0.72 0.15 70;
+    --chart-4: 0.56 0.21 27;
+    --chart-5: 0.65 0.18 300;
+
+    --sidebar: 0.94 0.015 220;
+    --sidebar-foreground: 0.18 0.025 220;
+    --sidebar-primary: 0.45 0.11 200;
+    --sidebar-primary-foreground: 1 0 0;
+    --sidebar-accent: 0.89 0.015 220;
+    --sidebar-accent-foreground: 0.18 0.025 220;
+    --sidebar-border: 0.85 0.02 220;
+    --sidebar-ring: 0.45 0.11 200;
+  }
+
+  * {
+    @apply border-border;
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  html {
+    font-size: 16px;
+    -webkit-text-size-adjust: 100%;
+  }
+
+  body {
+    @apply bg-background text-foreground font-body;
+    min-height: 100vh;
+    overscroll-behavior: none;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6 {
+    @apply font-display;
+  }
+}
+
+@layer utilities {
+  .status-paid {
+    @apply bg-green-100 text-green-800 border border-green-200;
+  }
+  .status-partial {
+    @apply bg-amber-100 text-amber-800 border border-amber-200;
+  }
+  .status-unpaid {
+    @apply bg-red-100 text-red-800 border border-red-200;
+  }
+  .bottom-safe {
+    padding-bottom: env(safe-area-inset-bottom, 1rem);
+  }
+}
